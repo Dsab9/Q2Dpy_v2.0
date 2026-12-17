@@ -1,7 +1,7 @@
 # HEC-RAS calibration site config: Elk Cr nr Haystack Butte
 # Paths in single quotes are literal strings, backslashes and spaces are fine.
 
-hec_version = "701"
+hec_version = "702"
 EPSG = "EPSG:6514"           # EPSG:6514 NAD83(2011) MT state plane; EPSG:5703 NAVD88 height (m), use geoid2018
 gauge_el_NAVD88m = 1348.689
 

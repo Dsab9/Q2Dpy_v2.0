@@ -1,5 +1,5 @@
 Message  | Plan: '3hr_plan2' (elk_cr_agusta.p03)
-Message  | Simulation started at: 29Oct2026 03:47:27 PM
+Message  | Simulation started at: 18Nov2026 11:19:07 AM
 Message  | 
 Message  | PROCESS:RasProcess
 Message  | Writing Plan GIS Data...
@@ -8,5 +8,84 @@ Message  | Completed Writing Plan GIS Data
 Message  | Writing Geometry...
 Message  |   Terrain: Terrain
 Message  |   Land Cover: LandCover
-Message  |   Loading stored 2D Face Profiles
-Message  | Process: RasProcess killed.
+Progress | 0.16
+Progress | 1
+Progress | 1
+Progress | 0.01
+Progress | 0.04
+Progress | 0.07
+Progress | 0.09
+Progress | 0.12
+Progress | 0.14
+Progress | 0.17
+Progress | 0.2
+Progress | 0.23
+Progress | 0.26
+Progress | 0.28
+Progress | 0.3
+Progress | 0.33
+Progress | 0.36
+Progress | 0.39
+Progress | 0.41
+Progress | 0.43
+Progress | 0.46
+Progress | 0.49
+Progress | 0.52
+Progress | 0.54
+Progress | 0.57
+Progress | 0.6
+Progress | 0.63
+Progress | 0.66
+Progress | 0.69
+Progress | 0.72
+Progress | 0.75
+Progress | 0.78
+Progress | 0.8
+Progress | 0.83
+Progress | 0.85
+Progress | 0.88
+Progress | 0.91
+Progress | 0.94
+Progress | 0.97
+Progress | 1
+Message  |   Refreshed 2D Flow Area 'Perimeter' association tables: Associated Manning's n layer layer has been updated (23OCT2026 16:51:11 -> 18NOV2026 11:19:05)
+Message  | Completed Writing Geometry
+Message  | Writing Event Conditions ...
+Message  | Completed Writing Event Condition Data
+Message  | 
+Message  | PROCESS:RASGeomPreprocess
+Message  | 	
+Message  | Geometric Preprocessor HEC-RAS 7.0.2 October 2026
+Progress | 0.2
+Progress | 0.3
+Message  |  
+Progress | 0.3333333
+Progress | 1
+Message  | 
+Message  | Finished Processing Geometry
+Message  | 
+Message  | Parallelization CPU Affinity ON (Performance Cores {0,1,2,3})
+Message  | PROCESS:RasUnsteady
+Message  | 
+Message  | Performing Unsteady Flow Simulation  HEC-RAS 7.0.2 October 2026
+Progress | 0.1
+Progress | 0.2
+Progress | 0.3
+Message  |  
+Message  | 	
+Message  | Unsteady Input Summary:
+Message  | 
+Message  | 2D Area	Cells	 Cores	Solvers	
+Message  | Perimeter       	    6221	     4	    SWE-ELM Equation Set (original)
+Progress | 0.4
+Progress | 0.5
+Progress | 0.6
+Message  | Computational timestep = 00:00.3
+Message  | 
+Progress | 0.7333333
+Progress | 2.777778E-05
+Message  | Maximum iteration location	Cell	 WSEL	ERROR	ITERATIONS
+Message  | 
+Message  | 06AUG2025 00:01:00  Perimeter	      3418	 1350.18	   0.014	20
+Message  | 06AUG2025 00:01:03  Perimeter	      3418	 1350.43	   0.013	20
+Message  | Process: RasUnsteady killed.

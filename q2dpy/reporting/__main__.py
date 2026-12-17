@@ -10,7 +10,7 @@ import argparse
 from .builder import make_report
 
 
-def main():
+def main() -> None:
     ap = argparse.ArgumentParser(
         prog=f"python -m {__package__}",
         description="Build a calibration report for a finished Q2Dpy run.")
